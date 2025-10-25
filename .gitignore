@@ -1,0 +1,38 @@
+# Dependências do Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Diretórios de build
+build/
+dist/
+
+# Configurações do ambiente
+.env
+.env.local
+.env.*.local
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Cache do npm e Yarn
+.cache/
+.pnp/
+.pnp.js
+
+# Configurações do editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Outros
+coverage/
+*.lock

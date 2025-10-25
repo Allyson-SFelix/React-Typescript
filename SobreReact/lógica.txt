@@ -1,0 +1,67 @@
+-> VIRTUAL DOM
+
+
+-> COMPONENTES
+    -Um componente é uma função (ou classe) que:
+        -recebe dados (props);
+        -mantém ou não um estado interno (state);
+        -retorna JSX (HTML misturado com lógica JS/TS).
+
+    "seria uma função/class que return HTML"
+
+-> ESTADO
+    - Renderiza o componente qual há alguma mudança  
+    - ex: 
+        UseState significa quando eu mexo nessa variável / mudo o seu valor, 
+    faz com que re-execute o componente onde contem ela declarada como useState
+
+-> CICLO DE VIDA / EFEITOS
+    - UseEffect(() =>{
+        //...
+    ,[]});
+
+    - Significa que ao mudar algo dentro do [] ele aplicará determinado efeito, 
+    caso vazio ele apenas rodará esse efeito na criação inicial,
+    caso sem [] ele é executado toda vez que houver re-renderização
+
+
+-> COMUNICAÇÃO ENTRE COMPONENTES
+    - Pai -> Filho
+        - A função pai, ao chamar uma função do filho deverá se comunicar de uma forma específica:
+            function pai (){
+                filho(variavel=dado)
+            }
+
+            function filho({variavel}:estrutura){
+             return algo
+            }
+
+            [OBS: o tipo estrutura é porque a comunicação ocorre por meio do props
+                {
+                    variavel:dado
+                }
+            ]
+            [OBS: se a função retorna alguma alteração no documento como um comando HTML, deverá ser assim:
+                return <filho variavel=dado\>
+            ]
+
+    
+    - Filho -> Pai
+
+        - Pai cria a função dentro de sua função e passa como prop para o filho executar
+        ex:
+            function pai (){
+                função(dados);
+                <filho nomeArgumento={função}/>;
+            }
+
+            function filho({nomeArgumento}:estrutura_prop){
+             return nomeArgumento(dados);
+            }
+
+
+-> NÃO MUDA DIRETAMENTE COM COMANDOS DOM
+    - Não preciso realizar os comandos de DOM
+    - Quando ocorrer a re-renderização de um componente, será devido a mudança de um estado
+    - Com essa mudança, posso mudar algo já com o return HTML ou algo desse tipo sem usar DOM(ElementById ...)
+    - Você só diz como a interface deve parecer com certos dados e garante que esteja sempre em sincronia com o estado atual.

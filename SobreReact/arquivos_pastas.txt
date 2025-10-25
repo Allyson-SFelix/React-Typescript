@@ -1,0 +1,11 @@
+| Pasta / Arquivo | Função principal                                     | Quando mexer                                     |
+| --------------- | -----------------------------------------------------| ------------------------------------------------ |
+| `main.tsx`      | Ponto de entrada, montagem no DOM                    | Quando adicionar providers globais               |
+| `App.tsx`       | Estrutura e rotas principais                         | Ao criar novas páginas ou layout global          |
+| `components/`   | Componentes reutilizáveis                            | Quando precisar de botões, inputs etc            |
+| `pages/`        | Telas completas (Home, Login...)                     | Ao criar novas rotas/telas                       |
+| `hooks/`        | Lógicas reutilizáveis (custom hooks)                 | Quando quiser evitar código repetido             |
+| `services/`     | Comunicação com a API                                | Quando conectar ao back-end                      |
+| `types/`        | Tipos e interfaces globais                           | Quando definir modelos de dados                  |
+| `styles/`       | Estilos/temas globais ou de componentes              | Quando mexer no design geral                     |
+| `context/`      | Estado global                                        | Quando vários componentes precisam do mesmo dado |
